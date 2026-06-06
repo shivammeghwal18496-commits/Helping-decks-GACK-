@@ -1,0 +1,6 @@
+{
+  "name": "Helping Desks GACK",
+  "description": "Government Arts College Kota (GACK) Student Grievance & Support Portal by Team Nikhil Singh. Register complaints, track status, and view announcements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

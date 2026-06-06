@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Noto Sans Devanagari", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-gack-blue-50: #f0f7ff;
+  --color-gack-blue-100: #e0f0fe;
+  --color-gack-blue-600: #0d47a1;
+  --color-gack-blue-700: #0a3c8a;
+  --color-gack-blue-800: #072e6e;
+  --color-gack-blue-900: #0a2540;
+  
+  --color-team-orange-50: #fff8f0;
+  --color-team-orange-100: #ffeedc;
+  --color-team-orange-500: #ff6f00;
+  --color-team-orange-600: #e65100;
+  --color-team-orange-700: #bf360c;
+  
+  --color-gack-gold: #ffd700;
+}
+
+@layer utilities {
+  /* Scrollbar customization */
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+  }
+}
+
